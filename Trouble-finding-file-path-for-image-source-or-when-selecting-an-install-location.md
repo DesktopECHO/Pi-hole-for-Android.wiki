@@ -4,4 +4,4 @@ Open it and browse to **p4a1x.tar.gz**, touch **...More** then **Properties** He
 
 Click **Copy Path** and paste that directly into Linux Deploy -- This way you can be 100% sure the location is correct.
 
-If Linux Deploy shows errors about not being able to write to the Android filesystem, use the file manager to verify install location and use.  You may need to pick a different folder where Linux Deploy has read/write access.
+If Linux Deploy shows errors about not being able to write to the Android filesystem, use the file manager to verify the image install location.  It's possible the folder you selected is not writable by Linux Deploy, and you need to pick a new location where Linux Deploy has read/write access.
